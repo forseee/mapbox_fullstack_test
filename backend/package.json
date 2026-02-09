@@ -1,0 +1,31 @@
+{
+  "name": "claritas-test-backend",
+  "version": "1.0.0",
+  "description": "Claritas API and PostGIS backend",
+  "main": "dist/server.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "nodemon -e ts --exec \"npx ts-node src/server.ts\"",
+    "start": "node dist/server.js",
+    "seed": "ts-node scripts/seed-from-geojson.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.2.4",
+    "express": "^5.2.1",
+    "pg": "^8.13.1"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/geojson": "^7946.0.16",
+    "@types/node": "^25.2.1",
+    "@types/pg": "^8.11.10",
+    "nodemon": "^3.1.11",
+    "ts-node": "^10.9.2"
+  }
+}

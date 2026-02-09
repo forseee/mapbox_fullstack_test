@@ -1,0 +1,1 @@
+export { fetchGeoJson } from "./geojson"
